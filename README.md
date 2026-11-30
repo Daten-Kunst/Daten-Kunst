@@ -20,3 +20,5 @@
 * **Data:** SQL, Data Modeling, Transformation, Visualization <br><br>
 * **Programming:** Python 
 
+### 📊 Projects
+- **[SBB Swiss Railway Passenger Volume (Power BI)](https://github.com/Daten-Kunst/SBB-Passenger-Volume-Dashboard)** : 10-year analysis of Swiss train station traffic using official SBB open data.
